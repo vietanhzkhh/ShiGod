@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="/public/icon.png">
+    <title>Trợ lý Chọn Trường Thông Minh</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style/main.css" />
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-H3397JKN8Q"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-H3397JKN8Q");
+    </script>
+  </head>
+  <body>
+    <div class="webapp">
+      <div class="header">
+        <div class="menu">
+          <div class="menu-mobile">
+            <img src="./public/nav.svg" alt="" />
+          </div>
+          <h2>A3K57</h2>
+          <div class="support">
+            <a
+              href="https://www.facebook.com/profile.php?id=61572965940489"
+              target="_blank"
+            >
+              <span>Hỗ trợ <i class="fa-solid fa-headset"></i></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="navbar">
+        <div class="content">
+          <h2>Lịch sử</h2>
+          <div>
+            <img
+              src="./public/close.svg"
+              alt=""
+              style="width: 16px; height: 16px"
+              class="close-menu-mobile"
+            />
+          </div>
+        </div>
+        <ul class="list"></ul>
+      </div>
+      <div class="app">
+        <div class="container">
+          <h1>Trợ lý Chọn Trường Thông Minh</h1>
+          <div class="search-box">
+            <input
+              type="text"
+              id="keyword"
+              placeholder="Nhập từ khoá (ví dụ: kỹ thuật, kinh tế, Hà Nội...)"
+            />
+            <button onclick="getRecommendation()">Tư vấn</button>
+          </div>
+          <div class="box-idea">
+            <div class="idea">
+              <span><i class="fa-solid fa-lightbulb"></i> Gợi ý </span>
+            </div>
+            <div class="content">
+              <ul class="list-idea"></ul>
+            </div>
+          </div>
+          <div class="loader" id="loader"></div>
+          <div class="loader-icon" id="loader-icon"></div>
+          <div class="result" id="result"></div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script
+      src="https://kit.fontawesome.com/c1f0346f31.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
+
+
+
+
